@@ -82,3 +82,11 @@ Now you are ready to start your Hadoop cluster in one of the three supported mod
 •Fully-Distributed Mode
 
 </pre>
+
+Setup environment variables
+<pre>
+export HADOOP_HOME=/home/hadoop/hadoop-2.5.0
+export PATH=$PATH:$HADOOP_HOME/bin
+
+source ~/.bashrc
+</pre>
