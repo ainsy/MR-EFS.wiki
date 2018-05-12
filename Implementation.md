@@ -56,16 +56,25 @@ Unpack the downloaded Hadoop distribution. In the distribution, edit the file et
 vi /home/hadoop/hadoop-2.5.0/etc/hadoop/hadoop-env.sh
 
   # set to the root of your Java installation
-  export JAVA_HOME=/usr/java/latest
+  export JAVA_HOME=/home/hadoop/jdk/jdk1.8.0_162
 
   # Assuming your installation directory is /usr/local/hadoop
-  export HADOOP_PREFIX=/usr/local/hadoop
+  export HADOOP_PREFIX=/home/hadoop/hadoop-2.5.0/
 
 Try the following command:
 
   $ bin/hadoop
 
 This will display the usage documentation for the hadoop script.
+
+[hadoop@baron bin]$ ./hadoop version
+Hadoop 2.5.0
+Subversion http://svn.apache.org/repos/asf/hadoop/common -r 1616291
+Compiled by jenkins on 2014-08-06T17:31Z
+Compiled with protoc 2.5.0
+From source with checksum 423dcd5a752eddd8e45ead6fd5ff9a24
+This command was run using /home/hadoop/hadoop-2.5.0/share/hadoop/common/hadoop-common-2.5.0.jar
+
 
 Now you are ready to start your Hadoop cluster in one of the three supported modes:
 •Local (Standalone) Mode
