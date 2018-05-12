@@ -99,3 +99,5 @@ source ~/.bashrc
 [hadoop@baron MR-EFS-master]$ ls
 bin  build.xml  datasets  lib  Model.jar  README.md  src
 </pre>
+
+To run the project, please refer:[https://github.com/ainsy/MR-EFS/blob/master/README.md](README.md)
