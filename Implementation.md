@@ -21,4 +21,5 @@ java -version
 Apache Ant version 1.7.1 compiled on April 26 2010
 
 
-## 4. hadoop2.5.2
+## 4. hadoop2.5.0
+Download binary from: [Hadoop 2.5.0](https://archive.apache.org/dist/hadoop/core/hadoop-2.5.0/)
