@@ -83,7 +83,7 @@ Now you are ready to start your Hadoop cluster in one of the three supported mod
 
 </pre>
 
-Setup environment variables
+Setup environment variables so that you can run Hadoop everywhere
 <pre>
 export HADOOP_HOME=/home/hadoop/hadoop-2.5.0
 export PATH=$PATH:$HADOOP_HOME/bin
