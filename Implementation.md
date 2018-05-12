@@ -7,7 +7,7 @@ su hadoop
 cd ~
 </pre>
 
-## 2. JDK1.7
+## 2. JDK1.8 installation
 <pre>
 Installation of the 64-bit JDK on Linux Platforms
 
