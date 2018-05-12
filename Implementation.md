@@ -42,12 +42,13 @@ The Java Development Kit files are installed in a directory called jdk1.8.0_vers
 Apache Ant version 1.7.1 compiled on April 26 2010
 </pre>
 
-## 4. hadoop2.5.0
+## 4. Hadoop2.5.0
 Reference:
 [Hadoop 2.5.2 Single node setup guide](https://hadoop.apache.org/docs/r2.5.2/hadoop-project-dist/hadoop-common/SingleCluster.html)
 
 Download binary from: [Hadoop 2.5.0](https://archive.apache.org/dist/hadoop/core/hadoop-2.5.0/)
 
+Change hadoop-env.sh
 <pre>
 [hadoop@baron ~]$ tar zxvf download/hadoop-2.5.0.tar.gz
 
@@ -89,4 +90,12 @@ export HADOOP_HOME=/home/hadoop/hadoop-2.5.0
 export PATH=$PATH:$HADOOP_HOME/bin
 
 source ~/.bashrc
+</pre>
+
+5. Download project MR-EFS
+<pre>
+[hadoop@baron MR-EFS-master]$ pwd
+/home/hadoop/AI_PROJ/MR-EFS-master
+[hadoop@baron MR-EFS-master]$ ls
+bin  build.xml  datasets  lib  Model.jar  README.md  src
 </pre>
