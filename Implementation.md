@@ -92,7 +92,7 @@ export PATH=$PATH:$HADOOP_HOME/bin
 source ~/.bashrc
 </pre>
 
-5. Download project MR-EFS
+## 5. Download project MR-EFS
 <pre>
 [hadoop@baron MR-EFS-master]$ pwd
 /home/hadoop/AI_PROJ/MR-EFS-master
@@ -101,3 +101,34 @@ bin  build.xml  datasets  lib  Model.jar  README.md  src
 </pre>
 
 To run the project, please refer:[https://github.com/ainsy/MR-EFS/blob/master/README.md](README.md)
+
+## 6. Run the project
+Environment variables
+<pre>
+export HADOOP_HOME=/home/hadoop/hadoop-2.5.0
+export PATH=$PATH:$HADOOP_HOME/bin
+source ~/.bashrc
+
+Login as hadoop
+<pre>
+cd ~/AI_PROJ/MR-EFS-master
+</pre>
+
+Create descriptor
+<pre>
+rm -rf ~/AI_PROJ/MR-EFS-master/datasets/page-blocks-5-fold/page-blocks.info
+hadoop jar Model.jar org.apache.mahout.classifier.df.tools.Describe -p  datasets/page-blocks-5-fold/page-blocks-5-3tra.data  -f  datasets/page-blocks-5-fold/page-blocks.info -d  10 N L
+</pre>
+
+Do feature selection
+<pre>
+rm -rf ~/AI_PROJ/MR-EFS-master/output-FS-pageblocks
+cd ~/AI_PROJ/MR-EFS-master
+hadoop jar Model.jar org.apache.mahout.classifier.feature_selection.mapreduce.FeatureSelectionModel -Dmapred.max.split.size=55411 -d datasets/page-blocks-5-fold/page-blocks-5-3tra.data  -he datasets/page-blocks-5-fold/page-blocks.header  -ds datasets/page-blocks-5-fold/page-blocks.info  -o output-FS-pageblocks
+</pre>
+
+Construct new dataset for classification
+<pre>
+rm -rf ~/AI_PROJ/MR-EFS-master/output-FSconstructor
+hadoop jar Model.jar org.apache.mahout.classifier.feature_selection.mapreduce.FSconstructor -i datasets/page-blocks-5-fold/page-blocks-5-2tra.data -fs output-FS-pageblocks/seleccionadas.txt -ds datasets/page-blocks-5-fold/page-blocks.info -he datasets/page-blocks-5-fold/page-blocks.header -o output-FSconstructor
+</pre>
