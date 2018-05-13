@@ -108,6 +108,7 @@ Environment variables
 export HADOOP_HOME=/home/hadoop/hadoop-2.5.0
 export PATH=$PATH:$HADOOP_HOME/bin
 source ~/.bashrc
+</pre>
 
 Login as hadoop
 <pre>
