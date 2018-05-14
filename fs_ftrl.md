@@ -8,7 +8,7 @@ Environment: Linux Redhat 6.5
 3. Python 3.6.2
 
 Step 1. Download dataset
-
+http://labs.criteo.com/2014/09/kaggle-contest-dataset-now-available-academic-use/
 
 Step 2. Upload source code
 
