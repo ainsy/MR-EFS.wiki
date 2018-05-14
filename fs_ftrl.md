@@ -1,5 +1,7 @@
 Requisition
 
+Assume that following tools are installed properly in your machine
+
 Environment: Linux Redhat 6.5
 1. JDK1.7
 2. Hadoop-2.5.0 or above
